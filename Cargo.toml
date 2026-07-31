@@ -1,0 +1,7 @@
+[package]
+name = "ida-mcp"
+version = "0.1.0"
+edition = "2024"
+description = "IDA Pro MCP plugin toolchain: install the ida-mcp plugin, launch IDA and probe the MCP server."
+
+[dependencies]

@@ -1,0 +1,17 @@
+/target
+*.i64
+*.idb
+*.id0
+*.id1
+*.id2
+*.nam
+*.log
+tests/fixtures/*.exe
+tests/fixtures/*.pdb
+tests/fixtures/*.i64
+tests/fixtures/*.til
+__pycache__/
+*.pyc
+.idea
+Cargo.lock
+
